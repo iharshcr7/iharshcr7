@@ -2,7 +2,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:301060,50:5425A0,100:8A2BE2&height=200&section=header&text=Harsh Chauhan &fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20%20Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:301060,50:5425A0,100:8A2BE2&height=200&section=header&text=Harsh Chauhan &fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=15" width="100%"/>
 
 <a href="https://github.com/YOUR_USERNAME">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+real-world+projects;Exploring+AI+%26+Machine+Learning;Full+Stack+Development;Always+Learning+Something+New" />
