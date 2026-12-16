@@ -202,23 +202,6 @@ Desktop application for student records, room allocation and fee management.
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iharshcr7&bg_color=0D1117&color=9B8CFF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=iharshcr7&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%"/>
-
-</div>
 
 ---
 
